@@ -1,7 +1,7 @@
 ![Banner](https://i.ibb.co/0n1qdN9/Frame-31.png)
 :paperclip: _Códigos desenvolvidos para o projeto POP da Cesar School._
 
-![Badge](https://img.shields.io/github/last-commit/anabxms/haskell?color=blue&style=flat-square) ![Badge](https://img.shields.io/github/license/romulolyra/projeto3?color=blue&style=flat-square) ![Badge](https://img.shields.io/github/issues/romulolyra/projeto3?color=blue&style=flat-square) ![Badge](https://img.shields.io/github/stars/romulolyra/projeto3?color=blue&style=flat-square)
+![Badge](https://img.shields.io/github/last-commit/romulolyra/projeto3?color=blue&style=flat-square) ![Badge](https://img.shields.io/github/license/romulolyra/projeto3?color=blue&style=flat-square) ![Badge](https://img.shields.io/github/issues/romulolyra/projeto3?color=blue&style=flat-square) ![Badge](https://img.shields.io/github/stars/romulolyra/projeto3?color=blue&style=flat-square)
 
 # Briefing
 
@@ -42,4 +42,3 @@ Para criar as páginas, a equipe decidiu usar a dependência de projeto chamada 
 [![Amanda](https://i.ibb.co/QQGvDfB/Whats-App-Image-2021-05-08-at-12-08-2.png)](/)  | [![Bianca](https://i.ibb.co/vz6Gxhc/IMG-0075-1.png)](https://www.linkedin.com/in/bianca-limas/)  | [![Gustavo](https://i.ibb.co/9r5gkPr/Whats-App-Image-2021-04-09-at-12-30-1.png)](/) | [![Isadora](https://i.ibb.co/BCfhCgW/isa.png)](https://www.linkedin.com/in/isadora-ulisses-73b49b1ba/)| [![Matheus](https://i.ibb.co/4NDYcxq/matheus.png)](https://www.linkedin.com/in/matheus-mfc)
 ---|---|---|---|---
 **Amanda Queiroz** :sauropod: | **Bianca Lima** :octopus: | **Gustavo Salsa** :shamrock: | **Isadora Ulisses** :koala: | **Matheus Farias** :shrimp: 
-
